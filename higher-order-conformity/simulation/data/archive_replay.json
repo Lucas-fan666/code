@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "reason": "different graph/initial/clock streams and sample sizes; identical-input replay agrees",
+  "profiles": [
+    {
+      "profile": "d_ring",
+      "replayed_trajectories": 960,
+      "max_terminal_mean_error": 5.551115123125783e-17,
+      "max_L_error": 0.0,
+      "archived_support_increment": 0.5229166666666667,
+      "original_keys": "graph=(seed,10,net), initial=(seed,20,net,task,shape), roster=(seed,22,net,task), tape=(seed,30,net,task)",
+      "new_keys": "graph=(seed,101,family,N,net), initial=(seed,201,family,N,net,task,shape), roster=(seed,221,...), tape=(seed,301,...)"
+    },
+    {
+      "profile": "b_degree7",
+      "replayed_trajectories": 960,
+      "max_terminal_mean_error": 5.551115123125783e-17,
+      "max_L_error": 0.0,
+      "archived_support_increment": 1.1,
+      "original_keys": "graph=(seed,10,net), initial=(seed,20,net,task,shape), roster=(seed,22,net,task), tape=(seed,30,net,task)",
+      "new_keys": "graph=(seed,101,family,N,net), initial=(seed,201,family,N,net,task,shape), roster=(seed,221,...), tape=(seed,301,...)"
+    }
+  ]
+}

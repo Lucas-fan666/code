@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "family": "d_ring",
+      "eta": 0,
+      "gamma": 0,
+      "state_error": 0.0,
+      "weight_error": 5.551115123125783e-17
+    },
+    {
+      "family": "d_ring",
+      "eta": 0,
+      "gamma": 2,
+      "state_error": 0.0,
+      "weight_error": 5.551115123125783e-17
+    },
+    {
+      "family": "d_ring",
+      "eta": 0,
+      "gamma": 4,
+      "state_error": 0.0,
+      "weight_error": 5.551115123125783e-17
+    },
+    {
+      "family": "d_ring",
+      "eta": 0.5,
+      "gamma": 0,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "d_ring",
+      "eta": 0.5,
+      "gamma": 2,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "d_ring",
+      "eta": 0.5,
+      "gamma": 4,
+      "state_error": 0.0,
+      "weight_error": 1.1102230246251565e-16
+    },
+    {
+      "family": "d_ring",
+      "eta": 1,
+      "gamma": 0,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "d_ring",
+      "eta": 1,
+      "gamma": 2,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "d_ring",
+      "eta": 1,
+      "gamma": 4,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "b_degree7",
+      "eta": 0,
+      "gamma": 0,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "b_degree7",
+      "eta": 0,
+      "gamma": 2,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "b_degree7",
+      "eta": 0,
+      "gamma": 4,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "b_degree7",
+      "eta": 0.5,
+      "gamma": 0,
+      "state_error": 0.0,
+      "weight_error": 5.551115123125783e-17
+    },
+    {
+      "family": "b_degree7",
+      "eta": 0.5,
+      "gamma": 2,
+      "state_error": 0.0,
+      "weight_error": 5.551115123125783e-17
+    },
+    {
+      "family": "b_degree7",
+      "eta": 0.5,
+      "gamma": 4,
+      "state_error": 0.0,
+      "weight_error": 5.551115123125783e-17
+    },
+    {
+      "family": "b_degree7",
+      "eta": 1,
+      "gamma": 0,
+      "state_error": 0.0,
+      "weight_error": 1.1102230246251565e-16
+    },
+    {
+      "family": "b_degree7",
+      "eta": 1,
+      "gamma": 2,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "family": "b_degree7",
+      "eta": 1,
+      "gamma": 4,
+      "state_error": 0.0,
+      "weight_error": 0.0
+    }
+  ]
+}

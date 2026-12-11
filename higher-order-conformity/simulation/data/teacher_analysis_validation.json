@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "probe": {
+    "status": "passed",
+    "trajectories": 10800,
+    "terminal_time_rows": 32400,
+    "reused_T20_prefixes": 800,
+    "max_prefix_difference": 0.0,
+    "seconds": 25.188462372999993
+  },
+  "minority_definition": "informed minority at q=.4; uninformed minority at q=.6; weight>half and endpoint reversals are separate events",
+  "phase_interpretation": "performance boundary; compare finite-size/time diagnostics, without equating an MSE zero with a phase transition",
+  "risk_budget_interpretation": "predictable event-mark estimates of Dynkin integrals; equality is in expectation, not per trajectory",
+  "selected_risk_residuals": [
+    {
+      "n": 300,
+      "gamma": 0,
+      "ratio": 1.4,
+      "residual": 4.006860227063742e-06,
+      "low": -8.607236495036246e-05,
+      "high": 5.89646326183412e-05
+    },
+    {
+      "n": 300,
+      "gamma": 0,
+      "ratio": 1.8,
+      "residual": -1.1376361433981449e-05,
+      "low": -0.00010884336451892252,
+      "high": 4.9497145853441396e-05
+    },
+    {
+      "n": 300,
+      "gamma": 0,
+      "ratio": 2.2,
+      "residual": -1.0318602371565185e-05,
+      "low": -0.00011456221459357996,
+      "high": 6.029830541165932e-05
+    },
+    {
+      "n": 300,
+      "gamma": 2,
+      "ratio": 1.4,
+      "residual": 8.6717772132767e-06,
+      "low": -6.659690139013095e-05,
+      "high": 6.902704025701349e-05
+    },
+    {
+      "n": 300,
+      "gamma": 2,
+      "ratio": 1.8,
+      "residual": 8.621824430343042e-06,
+      "low": -6.807096033319149e-05,
+      "high": 7.54525345980441e-05
+    },
+    {
+      "n": 300,
+      "gamma": 2,
+      "ratio": 2.2,
+      "residual": 8.169640458681324e-06,
+      "low": -7.062068612034733e-05,
+      "high": 8.425113153207206e-05
+    },
+    {
+      "n": 1000,
+      "gamma": 0,
+      "ratio": 1.4,
+      "residual": -3.59620675678093e-07,
+      "low": -5.560019553537203e-05,
+      "high": 4.991664689017618e-05
+    },
+    {
+      "n": 1000,
+      "gamma": 0,
+      "ratio": 1.8,
+      "residual": -1.4269194471805506e-05,
+      "low": -7.423314432266714e-05,
+      "high": 4.451280178003851e-05
+    },
+    {
+      "n": 1000,
+      "gamma": 0,
+      "ratio": 2.2,
+      "residual": -2.1546420164456772e-05,
+      "low": -8.437447122917552e-05,
+      "high": 4.088775681558159e-05
+    },
+    {
+      "n": 1000,
+      "gamma": 2,
+      "ratio": 1.4,
+      "residual": 1.3438239726438278e-05,
+      "low": -3.684009901642811e-05,
+      "high": 6.881317867854924e-05
+    },
+    {
+      "n": 1000,
+      "gamma": 2,
+      "ratio": 1.8,
+      "residual": -3.188081577992667e-06,
+      "low": -6.350738155177123e-05,
+      "high": 5.9041414173244216e-05
+    },
+    {
+      "n": 1000,
+      "gamma": 2,
+      "ratio": 2.2,
+      "residual": -9.670723193818372e-06,
+      "low": -7.661601169491537e-05,
+      "high": 5.8045006247160454e-05
+    },
+    {
+      "n": 2000,
+      "gamma": 0,
+      "ratio": 1.4,
+      "residual": 4.4938608777681357e-07,
+      "low": -4.115051466487761e-05,
+      "high": 4.1503895796876346e-05
+    },
+    {
+      "n": 2000,
+      "gamma": 0,
+      "ratio": 1.8,
+      "residual": -9.008566165582698e-07,
+      "low": -3.791054308075328e-05,
+      "high": 3.777051472794415e-05
+    },
+    {
+      "n": 2000,
+      "gamma": 0,
+      "ratio": 2.2,
+      "residual": -4.411823712069396e-06,
+      "low": -4.466837241170582e-05,
+      "high": 3.7675209768919954e-05
+    },
+    {
+      "n": 2000,
+      "gamma": 2,
+      "ratio": 1.4,
+      "residual": -1.1849014612360622e-05,
+      "low": -4.0829445197758384e-05,
+      "high": 1.7410446191253322e-05
+    },
+    {
+      "n": 2000,
+      "gamma": 2,
+      "ratio": 1.8,
+      "residual": -9.770489764371321e-06,
+      "low": -3.905776063981186e-05,
+      "high": 2.0840592933159403e-05
+    },
+    {
+      "n": 2000,
+      "gamma": 2,
+      "ratio": 2.2,
+      "residual": -8.39082540269178e-06,
+      "low": -3.493107946689049e-05,
+      "high": 2.036397710106234e-05
+    }
+  ]
+}

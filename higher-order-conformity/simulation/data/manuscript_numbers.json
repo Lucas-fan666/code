@@ -1,0 +1,1344 @@
+[
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 0.4491666666666667,
+    "ci_low": 0.3941666666666667,
+    "ci_high": 0.5025
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 1.0108333333333333,
+    "ci_low": 0.9175000000000001,
+    "ci_high": 1.108354166666667
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 13.394632206759443,
+    "ci_low": 11.729400258629232,
+    "ci_high": 15.016354439215936
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 21.438670908448213,
+    "ci_low": 19.62614009368299,
+    "ci_high": 23.33987038330738
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "size30",
+      "profile": "d_ring",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time",
+      "n": 2000
+    },
+    "value": 0.47083333333333327,
+    "ci_low": 0.45083333333333336,
+    "ci_high": 0.48999999999999994
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "size30",
+      "profile": "b_degree7",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time",
+      "n": 2000
+    },
+    "value": 0.6050000000000002,
+    "ci_low": 0.5708333333333335,
+    "ci_high": 0.6391666666666668
+  },
+  {
+    "record_type": "dose",
+    "filters": {
+      "cohort": "distribution30",
+      "profile": "d_ring",
+      "metric": "directional_shift",
+      "weight": 0.55
+    },
+    "value": 0.003902183664346933,
+    "ci_low": 0.00343385190264683,
+    "ci_high": 0.004366831008201483
+  },
+  {
+    "record_type": "dose",
+    "filters": {
+      "cohort": "distribution30",
+      "profile": "d_ring",
+      "metric": "directional_shift",
+      "weight": 0.9
+    },
+    "value": 0.02246221912983132,
+    "ci_low": 0.022126933763505788,
+    "ci_high": 0.022790581948677797
+  },
+  {
+    "record_type": "dose",
+    "filters": {
+      "cohort": "distribution30",
+      "profile": "b_degree7",
+      "metric": "directional_shift",
+      "weight": 0.55
+    },
+    "value": 0.004216687111068471,
+    "ci_low": 0.0037955427771299076,
+    "ci_high": 0.004610864169396047
+  },
+  {
+    "record_type": "dose",
+    "filters": {
+      "cohort": "distribution30",
+      "profile": "b_degree7",
+      "metric": "directional_shift",
+      "weight": 0.9
+    },
+    "value": 0.019830902485150164,
+    "ci_low": 0.019486082081114322,
+    "ci_high": 0.020173745245951353
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "dense_reference",
+      "metric": "dense_vs_mean_gain_pct"
+    },
+    "value": 8.197960104693202,
+    "ci_low": 7.114260634296197,
+    "ci_high": 9.318604686914568
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "bimodal",
+      "scheme": "M0-P*",
+      "metric": "coexistence_time"
+    },
+    "value": -0.52,
+    "ci_low": -0.575,
+    "ci_high": -0.46249999999999997
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "bimodal",
+      "scheme": "M0-P*",
+      "metric": "coexistence_time"
+    },
+    "value": -0.21916666666666665,
+    "ci_low": -0.3233333333333333,
+    "ci_high": -0.11166666666666665
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "bimodal",
+      "scheme": "M2-P*",
+      "metric": "coexistence_time"
+    },
+    "value": -0.07083333333333333,
+    "ci_low": -0.13499999999999995,
+    "ci_high": -0.009145833333333185
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "bimodal",
+      "scheme": "M2-P*",
+      "metric": "coexistence_time"
+    },
+    "value": 0.7916666666666666,
+    "ci_low": 0.6525,
+    "ci_high": 0.9483333333333334
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "Combined",
+      "metric": "directional_shift"
+    },
+    "value": 0.0034654946704251958,
+    "ci_low": 0.0031636858509647247,
+    "ci_high": 0.0037661552928389946
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "Support",
+      "metric": "directional_shift"
+    },
+    "value": 0.0010548893749318708,
+    "ci_low": 0.000825748207348162,
+    "ci_high": 0.0012855185704982344
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "Combined",
+      "metric": "directional_shift_normalized"
+    },
+    "value": 0.11298057418864094,
+    "ci_low": 0.10308104291324878,
+    "ci_high": 0.1227195206067366
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "Combined",
+      "metric": "directional_shift"
+    },
+    "value": 0.01188976646790336,
+    "ci_low": 0.011501540439514799,
+    "ci_high": 0.012279188521900965
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "Support",
+      "metric": "directional_shift"
+    },
+    "value": 0.004809617441474651,
+    "ci_low": 0.004505213887456269,
+    "ci_high": 0.005117166090085363
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "Combined",
+      "metric": "directional_shift_normalized"
+    },
+    "value": 0.13704250118361294,
+    "ci_low": 0.13198355413554244,
+    "ci_high": 0.14199797402506414
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "Combined",
+      "metric": "directional_shift"
+    },
+    "value": 0.0032479849517411488,
+    "ci_low": 0.002922711246646641,
+    "ci_high": 0.003569182899298902
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "Support",
+      "metric": "directional_shift"
+    },
+    "value": 0.0008734901496408077,
+    "ci_low": 0.000639943838766615,
+    "ci_high": 0.0011050363022287405
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "Combined",
+      "metric": "directional_shift_normalized"
+    },
+    "value": 0.10452289362626957,
+    "ci_low": 0.0935330550579264,
+    "ci_high": 0.11526399697629382
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "Combined",
+      "metric": "directional_shift"
+    },
+    "value": 0.01146448686537017,
+    "ci_low": 0.011108280657076029,
+    "ci_high": 0.011801285856919783
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "Support",
+      "metric": "directional_shift"
+    },
+    "value": 0.003748221802465327,
+    "ci_low": 0.0034315843713288523,
+    "ci_high": 0.0040661963925496146
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "Combined",
+      "metric": "directional_shift_normalized"
+    },
+    "value": 0.13357713945088512,
+    "ci_low": 0.12906663677499186,
+    "ci_high": 0.1379016247160522
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode"
+    },
+    "value": -0.0001797719577524896,
+    "ci_low": -0.00019940973631420826,
+    "ci_high": -0.0001613406838093139
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode_relative_pct"
+    },
+    "value": -18.127776003890716,
+    "ci_low": -20.075102409504662,
+    "ci_high": -16.290040048900433
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean"
+    },
+    "value": 3.540559276768013e-05,
+    "ci_low": 2.9056822153226227e-05,
+    "ci_high": 4.155913013223999e-05
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean_relative_pct"
+    },
+    "value": 69.51223178299084,
+    "ci_low": 56.33625345283678,
+    "ci_high": 82.81012331377741
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode"
+    },
+    "value": -0.001851504214521239,
+    "ci_low": -0.001905661035163439,
+    "ci_high": -0.0017960280054207939
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode_relative_pct"
+    },
+    "value": -24.43757601059695,
+    "ci_low": -25.29955200773716,
+    "ci_high": -23.5804283010288
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean"
+    },
+    "value": 0.00017255146470064204,
+    "ci_low": 0.00015278033426779968,
+    "ci_high": 0.00019244835521562174
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean_relative_pct"
+    },
+    "value": 348.3802782615914,
+    "ci_low": 288.50793954743665,
+    "ci_high": 414.7227689096946
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode"
+    },
+    "value": -0.0001563087167578776,
+    "ci_low": -0.00017839286788008364,
+    "ci_high": -0.00013441332950120416
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode_relative_pct"
+    },
+    "value": -15.42125480999921,
+    "ci_low": -17.56346460908897,
+    "ci_high": -13.342678123663104
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean"
+    },
+    "value": 3.2796991705498865e-05,
+    "ci_low": 2.6655079801971222e-05,
+    "ci_high": 3.886504183009488e-05
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "skewed",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean_relative_pct"
+    },
+    "value": 68.3508055935614,
+    "ci_low": 54.01700855814355,
+    "ci_high": 83.10896416215678
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode"
+    },
+    "value": -0.0017809190083129317,
+    "ci_low": -0.0018351140976388205,
+    "ci_high": -0.0017288674805191022
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mode_relative_pct"
+    },
+    "value": -24.023295436970614,
+    "ci_low": -24.801167647489894,
+    "ci_high": -23.260364032901503
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean"
+    },
+    "value": 0.00017880461314614805,
+    "ci_low": 0.00016498005708477623,
+    "ci_high": 0.00019186650267108163
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "asymmetric_bimodal",
+      "scheme": "M2-Mean",
+      "metric": "delta_mse_mean_relative_pct"
+    },
+    "value": 378.69306501543474,
+    "ci_low": 333.75367597433143,
+    "ci_high": 431.411983753919
+  },
+  {
+    "record_type": "information",
+    "filters": {
+      "cohort": "information30",
+      "profile": "d_ring",
+      "gamma": 2,
+      "informed": 0.2,
+      "common_bias": 0.2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": 13.350079776343629,
+    "ci_low": 12.982369212750394,
+    "ci_high": 13.701802988963719
+  },
+  {
+    "record_type": "information",
+    "filters": {
+      "cohort": "information30",
+      "profile": "d_ring",
+      "gamma": 2,
+      "informed": 0.7,
+      "common_bias": 0.2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": -29.268205991769463,
+    "ci_low": -30.03439715944962,
+    "ci_high": -28.49940406060615
+  },
+  {
+    "record_type": "information",
+    "filters": {
+      "cohort": "information30",
+      "profile": "b_degree7",
+      "gamma": 2,
+      "informed": 0.2,
+      "common_bias": 0.2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": 11.701232255925397,
+    "ci_low": 11.385518264995941,
+    "ci_high": 12.020814296914631
+  },
+  {
+    "record_type": "information",
+    "filters": {
+      "cohort": "information30",
+      "profile": "b_degree7",
+      "gamma": 2,
+      "informed": 0.7,
+      "common_bias": 0.2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": -25.97523217854371,
+    "ci_low": -26.86490347658772,
+    "ci_high": -25.11008482640133
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "dense_reference",
+      "metric": "prediction_mse"
+    },
+    "value": 0.0239889251600096,
+    "ci_low": 0.0227768875383498,
+    "ci_high": 0.0252956879072978
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "mean",
+      "metric": "prediction_mse"
+    },
+    "value": 0.026131146091489,
+    "ci_low": 0.0249344021162183,
+    "ci_high": 0.0274286598792707
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "metric": "dense_minus_distance_discount"
+    },
+    "value": -0.0013748242687075,
+    "ci_low": -0.0016267891023264,
+    "ci_high": -0.0011345725783924
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "metric": "dense_minus_center_weighted"
+    },
+    "value": -0.0005006955703907,
+    "ci_low": -0.0006584262423463,
+    "ci_high": -0.0003490486173334
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "two_step_mean",
+      "metric": "prediction_mse"
+    },
+    "value": 0.025843068412447,
+    "ci_low": 0.0246644219993367,
+    "ci_high": 0.02710658143975
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "distance_discount",
+      "metric": "prediction_mse"
+    },
+    "value": 0.0253637494287171,
+    "ci_low": 0.0241669144587169,
+    "ci_high": 0.026676299850641
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "center_weighted",
+      "metric": "prediction_mse"
+    },
+    "value": 0.0244896207304004,
+    "ci_low": 0.0232940404238147,
+    "ci_high": 0.0257896274617742
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "median",
+      "metric": "prediction_mse"
+    },
+    "value": 0.0240708729207844,
+    "ci_low": 0.022873461466524,
+    "ci_high": 0.0253649577837342
+  },
+  {
+    "record_type": "emp_estimate",
+    "filters": {
+      "condition": "all",
+      "scheme": "unchanged",
+      "metric": "prediction_mse"
+    },
+    "value": 0.0431051400927232,
+    "ci_low": 0.0408805870309661,
+    "ci_high": 0.0454943673241371
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "families30",
+      "profile": "small_world",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 0.40750000000000014,
+    "ci_low": 0.3666458333333333,
+    "ci_high": 0.44833333333333325
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "families30",
+      "profile": "small_world",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 12.286432160804024,
+    "ci_low": 10.99226363973081,
+    "ci_high": 13.595417787399871
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "families30",
+      "profile": "sbm",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 0.6766666666666666,
+    "ci_low": 0.6091666666666666,
+    "ci_high": 0.7441666666666666
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "families30",
+      "profile": "sbm",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 16.63934426229508,
+    "ci_low": 15.03492176536475,
+    "ci_high": 18.183714474925857
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "families30",
+      "profile": "scale_free",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 0.0783333333333333,
+    "ci_low": 0.02166666666666659,
+    "ci_high": 0.13749999999999987
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "families30",
+      "profile": "scale_free",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 1.6422082459818304,
+    "ci_low": 0.45139098367512354,
+    "ci_high": 2.8855383170119073
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "contacts_tasks",
+      "profile": "high_school",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 0.26875,
+    "ci_low": 0.21875,
+    "ci_high": 0.32083333333333336
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "contacts_tasks",
+      "profile": "high_school",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 8.285163776493256,
+    "ci_low": 6.675010697475398,
+    "ci_high": 9.928195189823098
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "contacts_tasks",
+      "profile": "hospital",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time"
+    },
+    "value": 0.22916666666666666,
+    "ci_low": 0.1125,
+    "ci_high": 0.3458333333333333
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "contacts_tasks",
+      "profile": "hospital",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "coexistence_time_relative_pct"
+    },
+    "value": 7.834757834757836,
+    "ci_low": 3.790463926874388,
+    "ci_high": 12.055310763506402
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "matched30",
+      "profile": "d_matched",
+      "condition": "aligned",
+      "scheme": "M2",
+      "metric": "high_weight_B-A"
+    },
+    "value": 0.2255144675221713,
+    "ci_low": 0.22284800325133505,
+    "ci_high": 0.2282760783498877
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "d_ring",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "first_loss_time"
+    },
+    "value": 0.44833333333333336,
+    "ci_low": 0.38,
+    "ci_high": 0.5133333333333333
+  },
+  {
+    "record_type": "effect",
+    "filters": {
+      "cohort": "primary30",
+      "profile": "b_degree7",
+      "shape": "bimodal",
+      "scheme": "M2-M0",
+      "metric": "first_loss_time"
+    },
+    "value": 0.9183333333333332,
+    "ci_low": 0.8324999999999999,
+    "ci_high": 1.0125
+  },
+  {
+    "record_type": "emp_stratum",
+    "filters": {
+      "h": 0.1,
+      "stratum": "all",
+      "metric": "directional_shift"
+    },
+    "value": 0.0431428648183967,
+    "ci_low": 0.0386628073184677,
+    "ci_high": 0.0477104588782875
+  },
+  {
+    "record_type": "emp_stratum",
+    "filters": {
+      "h": 0.1,
+      "stratum": "mode_more_accurate",
+      "metric": "directional_shift"
+    },
+    "value": 0.0710895403046565,
+    "ci_low": 0.0662172500954784,
+    "ci_high": 0.0763480024319942
+  },
+  {
+    "record_type": "emp_stratum",
+    "filters": {
+      "h": 0.1,
+      "stratum": "mean_more_accurate",
+      "metric": "directional_shift"
+    },
+    "value": -0.0151336117586117,
+    "ci_low": -0.0230327475002944,
+    "ci_high": -0.0071599688556077
+  },
+  {
+    "record_type": "emp_stratum",
+    "filters": {
+      "h": 0.1,
+      "stratum": "mode_more_accurate",
+      "metric": "delta_true_mse"
+    },
+    "value": -0.0218671464484247,
+    "ci_low": -0.0241350847968393,
+    "ci_high": -0.0197935518706996
+  },
+  {
+    "record_type": "emp_stratum",
+    "filters": {
+      "h": 0.1,
+      "stratum": "mean_more_accurate",
+      "metric": "delta_true_mse"
+    },
+    "value": -0.0077904619637517,
+    "ci_low": -0.0110454811341706,
+    "ci_high": -0.0045136491419995
+  },
+  {
+    "record_type": "noise",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 4,
+      "gamma": 2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": 37.193711306839774,
+    "ci_low": 35.982244071387754,
+    "ci_high": 38.38234201941745
+  },
+  {
+    "record_type": "noise",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 4,
+      "gamma": 2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": 35.690070413969984,
+    "ci_low": 34.468047889179516,
+    "ci_high": 36.79478415646075
+  },
+  {
+    "record_type": "noise",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": -22.139367112599565,
+    "ci_low": -22.809264212575968,
+    "ci_high": -21.46717934357645
+  },
+  {
+    "record_type": "noise",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": -19.244686306824637,
+    "ci_low": -20.024570086153744,
+    "ci_high": -18.459527855087885
+  },
+  {
+    "record_type": "noise",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "d_ring",
+      "informed": 0.4,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": 5.320356195712133,
+    "ci_low": 4.728435918661846,
+    "ci_high": 5.892406134487845
+  },
+  {
+    "record_type": "noise",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "b_degree7",
+      "informed": 0.4,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "metric": "delta_mse_true_relative_pct"
+    },
+    "value": 5.3789551335882395,
+    "ci_low": 5.024140092243197,
+    "ci_high": 5.735345500065325
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "d_ring",
+      "scheme": "M0",
+      "metric": "before_loss"
+    },
+    "value": 0.001910893287068879,
+    "ci_low": 0.0017470996854873702,
+    "ci_high": 0.0020626578388687746
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "d_ring",
+      "scheme": "M0",
+      "metric": "after_loss"
+    },
+    "value": 0.0050196913561233155,
+    "ci_low": 0.004712695563597793,
+    "ci_high": 0.005319715957071097
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "d_ring",
+      "scheme": "M0",
+      "metric": "loss_node_variance"
+    },
+    "value": 0.011354491162773326,
+    "ci_low": 0.01127023362710557,
+    "ci_high": 0.011438719224499365
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "d_ring",
+      "scheme": "M2",
+      "metric": "before_loss"
+    },
+    "value": 0.0026720989272666393,
+    "ci_low": 0.002501354759987781,
+    "ci_high": 0.0028325860085470973
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "d_ring",
+      "scheme": "M2",
+      "metric": "after_loss"
+    },
+    "value": 0.009068103157400203,
+    "ci_low": 0.008714067331453858,
+    "ci_high": 0.009418053595491766
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "d_ring",
+      "scheme": "M2",
+      "metric": "loss_node_variance"
+    },
+    "value": 0.011426428247243705,
+    "ci_low": 0.011343746026484074,
+    "ci_high": 0.01150886341090707
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "b_degree7",
+      "scheme": "M0",
+      "metric": "before_loss"
+    },
+    "value": 0.00185120127247949,
+    "ci_low": 0.0016921459762777146,
+    "ci_high": 0.002009781083624676
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "b_degree7",
+      "scheme": "M0",
+      "metric": "after_loss"
+    },
+    "value": 0.005767631488924563,
+    "ci_low": 0.005506587674639415,
+    "ci_high": 0.006017406854656479
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "b_degree7",
+      "scheme": "M0",
+      "metric": "loss_node_variance"
+    },
+    "value": 0.011546409131081231,
+    "ci_low": 0.01148986344836485,
+    "ci_high": 0.011601161430170134
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "b_degree7",
+      "scheme": "M2",
+      "metric": "before_loss"
+    },
+    "value": 0.0027865185752513275,
+    "ci_low": 0.002683199106309428,
+    "ci_high": 0.0028971263722354116
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "b_degree7",
+      "scheme": "M2",
+      "metric": "after_loss"
+    },
+    "value": 0.008580535988618052,
+    "ci_low": 0.008240053692324768,
+    "ci_high": 0.00893553837184707
+  },
+  {
+    "record_type": "timing_estimate",
+    "filters": {
+      "cohort": "primary30_replay",
+      "profile": "b_degree7",
+      "scheme": "M2",
+      "metric": "loss_node_variance"
+    },
+    "value": 0.011609326127787454,
+    "ci_low": 0.011551142811807491,
+    "ci_high": 0.01166134102682782
+  },
+  {
+    "record_type": "minority_audit",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 4,
+      "gamma": 2,
+      "metric": "minority_weight"
+    },
+    "value": 0.4285820163714388,
+    "ci_low": 0.4273661027396429,
+    "ci_high": 0.4297269541705263
+  },
+  {
+    "record_type": "minority_audit",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 4,
+      "gamma": 2,
+      "metric": "endpoint_reversal"
+    },
+    "value": 0.20499999999999996,
+    "ci_low": 0.17166666666666672,
+    "ci_high": 0.23666666666666666
+  },
+  {
+    "record_type": "minority_audit",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 4,
+      "gamma": 2,
+      "metric": "minority_weight"
+    },
+    "value": 0.4263594026192429,
+    "ci_low": 0.4247027028275536,
+    "ci_high": 0.4279282552234116
+  },
+  {
+    "record_type": "minority_audit",
+    "filters": {
+      "cohort": "noise30",
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 4,
+      "gamma": 2,
+      "metric": "endpoint_reversal"
+    },
+    "value": 0.18666666666666668,
+    "ci_low": 0.16000000000000003,
+    "ci_high": 0.21500000000000002
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 300,
+      "gamma": 2,
+      "time": 20,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8230496008773538,
+    "ci_low": 1.7548335529019197,
+    "ci_high": 1.8845897960819673
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 300,
+      "gamma": 2,
+      "time": 40,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8272135077781677,
+    "ci_low": 1.764252070153429,
+    "ci_high": 1.8889371811908635
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 300,
+      "gamma": 2,
+      "time": 80,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8227599132836663,
+    "ci_low": 1.7610536878381482,
+    "ci_high": 1.8845622908929383
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 1000,
+      "gamma": 2,
+      "time": 20,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8360417960934683,
+    "ci_low": 1.786047042574724,
+    "ci_high": 1.8864372850006632
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 1000,
+      "gamma": 2,
+      "time": 40,
+      "metric": "risk_crossover"
+    },
+    "value": 1.838664052369228,
+    "ci_low": 1.7829542438201789,
+    "ci_high": 1.89635990971189
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 1000,
+      "gamma": 2,
+      "time": 80,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8378053762322126,
+    "ci_low": 1.777747674186333,
+    "ci_high": 1.8987948093672238
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 2000,
+      "gamma": 2,
+      "time": 20,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8370002963703453,
+    "ci_low": 1.8053393413096663,
+    "ci_high": 1.8663663486984798
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 2000,
+      "gamma": 2,
+      "time": 40,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8488753785886984,
+    "ci_low": 1.8149351426427887,
+    "ci_high": 1.879101797373289
+  },
+  {
+    "record_type": "probe_crossover",
+    "filters": {
+      "cohort": "transition_probe10",
+      "profile": "d_ring",
+      "n": 2000,
+      "gamma": 2,
+      "time": 80,
+      "metric": "risk_crossover"
+    },
+    "value": 1.8549309107496383,
+    "ci_low": 1.8223002047833985,
+    "ci_high": 1.8850237263116347
+  }
+]

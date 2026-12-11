@@ -1,0 +1,27 @@
+{
+  "status": "implemented",
+  "date": "2026-12-09",
+  "main_equations": 15,
+  "main_figures": 7,
+  "si_figures": 13,
+  "si_equations": 4,
+  "si_first_use": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    9,
+    13,
+    11,
+    12
+  ],
+  "focus": "model innovation; persistence; drift; wisdom alignment",
+  "additional_probe_trajectories": 10800,
+  "replayed_existing_tasks": 2400,
+  "network_names": "canonical aliases, immutable scientific identifiers"
+}

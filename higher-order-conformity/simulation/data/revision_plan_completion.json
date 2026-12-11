@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "status": "implemented",
+  "title": "A, recommended",
+  "tightness": "30 networks x20 tasks, 43200 trajectories; fixed-identity reference logging added",
+  "early_window": "prespecified t<=2; all-horizon counter separately reported",
+  "updated_D_cost": 37.193711306839774,
+  "updated_B_cost": 35.690070413969984,
+  "supplement_first_use": [
+    4,
+    9,
+    1,
+    11,
+    2,
+    5,
+    6,
+    3,
+    7,
+    10,
+    12,
+    8
+  ],
+  "main_figures": 7,
+  "supplement_figures": 12,
+  "additional_topology_dynamics": false
+}

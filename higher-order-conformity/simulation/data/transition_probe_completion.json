@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "trajectories": 10800,
+  "terminal_time_rows": 32400,
+  "reused_T20_prefixes": 800,
+  "max_prefix_difference": 0.0,
+  "seconds": 25.188462372999993
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "HighSchool2013_proximity_net.csv.gz",
+    "url": "https://sociopatterns.org/assets/data/HighSchool2013_proximity_net.csv.gz",
+    "sha256": "ecf4a90312c8d72057f72e936c366b470e63876da7db846300044795f045e2ea",
+    "bytes": 653252
+  },
+  {
+    "name": "hospital_lyon_contacts.dat.gz",
+    "url": "https://sociopatterns.org/assets/data/hospital_lyon_contacts.dat.gz",
+    "sha256": "12124ddc438300bcaea0022d4937e0e566679e1fd8f11f16a62214fbebc2b012",
+    "bytes": 107986
+  }
+]

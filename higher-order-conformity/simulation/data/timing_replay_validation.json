@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "trajectories": 2400,
+  "max_terminal_difference": 5.551115123125783e-17,
+  "new_independent_samples": 0,
+  "interpretation": "descriptive split at trajectory-specific first loss; not causal mediation"
+}

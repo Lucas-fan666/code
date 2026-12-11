@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "profile": "d_ring",
+      "scheme": "P*",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "scheme": "M0",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "scheme": "M2",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "scheme": "P*",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "scheme": "M0",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "scheme": "M2",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "high_school",
+      "scheme": "P*",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "high_school",
+      "scheme": "M0",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "high_school",
+      "scheme": "M2",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "hospital",
+      "scheme": "P*",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "hospital",
+      "scheme": "M0",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    },
+    {
+      "profile": "hospital",
+      "scheme": "M2",
+      "max_state_error": 0,
+      "event_counts_identical": true,
+      "exposures_identical": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "n": 300,
+      "gamma": 0,
+      "max_state_error": 0,
+      "counts_identical": true,
+      "exposure_identical": true
+    },
+    {
+      "n": 300,
+      "gamma": 2,
+      "max_state_error": 0,
+      "counts_identical": true,
+      "exposure_identical": true
+    },
+    {
+      "n": 1000,
+      "gamma": 0,
+      "max_state_error": 0,
+      "counts_identical": true,
+      "exposure_identical": true
+    },
+    {
+      "n": 1000,
+      "gamma": 2,
+      "max_state_error": 0,
+      "counts_identical": true,
+      "exposure_identical": true
+    },
+    {
+      "n": 2000,
+      "gamma": 0,
+      "max_state_error": 0,
+      "counts_identical": true,
+      "exposure_identical": true
+    },
+    {
+      "n": 2000,
+      "gamma": 2,
+      "max_state_error": 0,
+      "counts_identical": true,
+      "exposure_identical": true
+    }
+  ]
+}

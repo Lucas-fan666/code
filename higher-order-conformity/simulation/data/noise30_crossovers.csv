@@ -1,0 +1,5 @@
+record_type,profile,gamma,informed,common_bias,metric,value,ci_low,ci_high
+noise_crossover,b_degree7,0,0.6,0.2,log_ratio_interpolated_zero,1.7649728124479638,1.6991218740518146,1.8339631473688036
+noise_crossover,b_degree7,2,0.6,0.2,log_ratio_interpolated_zero,1.7975108317792692,1.7537856367083988,1.8438811773347834
+noise_crossover,d_ring,0,0.6,0.2,log_ratio_interpolated_zero,1.7721554889204896,1.6907016852541379,1.8589358256441777
+noise_crossover,d_ring,2,0.6,0.2,log_ratio_interpolated_zero,1.8247704082029685,1.7729148041204013,1.880976233422838

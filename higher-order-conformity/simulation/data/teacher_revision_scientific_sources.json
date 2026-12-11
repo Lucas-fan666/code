@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "source_files": [
+    {
+      "path": "code/event_kernel.cpp",
+      "sha256": "e062a746366becca9bc27b5bec5fd765f61447b032d08ba63520d1fa702954bb"
+    },
+    {
+      "path": "code/archived_model/crowd_sim/dynamics.py",
+      "sha256": "65935e67d4b3cfe5bc5e68137d9603663aa7f3aa5cda68e86d75129915262e18"
+    },
+    {
+      "path": "code/archived_model/crowd_sim/network_b.py",
+      "sha256": "ab00d780b70e89be9f438bda68822311e75a90a0c3a381109a7e70d25ebba67e"
+    },
+    {
+      "path": "code/archived_model/crowd_sim/network_c.py",
+      "sha256": "a13d789d74d90c40b2f35ebfe84ad350e8921d1c683495ed25b818bd2815dc5b"
+    },
+    {
+      "path": "code/archived_model/crowd_sim/network_d.py",
+      "sha256": "b29f178dce656396572a7a984d6016761cf2239f05f6099d2188c516d7203063"
+    }
+  ]
+}

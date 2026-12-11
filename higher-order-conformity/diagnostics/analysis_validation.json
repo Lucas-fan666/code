@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "source_endpoint_matches": 7200,
+  "source_endpoint_max_error": 0.0,
+  "long_path_matches": 10800,
+  "long_path_max_error": 0.0,
+  "synthetic_units": 30,
+  "synthetic_tasks_per_unit": 20,
+  "contacts_replication": "240 paired tasks per fixed topology",
+  "bootstrap_draws": 4000,
+  "bootstrap_seed": 20261125,
+  "primary_boundary_grid": [
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2
+  ],
+  "extra_mechanism_ratio": 4,
+  "root_rule": "Adjacent sign change; no extrapolation or forced unique boundary. Unique-root fraction reported.",
+  "label_rule": "All labels passive; exact per-task path-risk closure checked during each replay.",
+  "range_bound": "At every event, conditional jump second moment is below the recorded range-dependent bound."
+}

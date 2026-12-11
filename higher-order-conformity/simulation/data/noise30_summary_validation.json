@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "trajectories": 43200,
+  "unit_networks": 30,
+  "bootstrap": 4000,
+  "added_observations": 20308,
+  "diagnostics": "Fixed person identity; first two time units distinguished from full horizon; opportunity denominators matched.",
+  "crossing": "Linear interpolation in log(noise ratio) between opposite-signed tested points; descriptive, with network bootstrap."
+}

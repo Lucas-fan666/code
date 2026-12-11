@@ -1,0 +1,13 @@
+﻿legacy_profile,display_id,display_zh,init_regime,scenario,structure,face_rule,networks,tasks_per_condition,n
+d_ring,RING,环形骨架高阶网络,base,static,,specified consecutive triples,30,20,300/1000/2000
+b_degree7,ER-CC,ER图团复形二维骨架,base,static,,all graph triangles,30,20,300/1000/2000
+small_world,SW-CC,小世界图团复形二维骨架,base,static,,all graph triangles,30,20,300
+sbm,SBM-CC,随机块模型团复形二维骨架,base,static,,all graph triangles,30,20,300
+scale_free,PA-CC,优先连接图团复形二维骨架,base,static,,all graph triangles,30,20,300
+c_adaptive,AR,反馈重连高阶网络,base,frozen/adaptive,,current projection triangles,12,20,300
+b_p20,ER-CC-dense,较密有向观察ER图及投影团复形二维骨架,dense,static,,all projection triangles,12,20,300
+c_p20,AR-dense,较密初始化的反馈重连高阶网络,dense,frozen/adaptive,,current projection triangles,12,20,300
+high_school,HS,高中接触高阶网络,observed,fixed,,same-window contact triangles,1,240,327
+hospital,HOSP,医院接触高阶网络,observed,fixed,,same-window contact triangles,1,240,75
+d_matched,MATCH-A,固定成对共现的匹配高阶结构A,matched,static,A,specified face trade A,30,20,300
+d_matched,MATCH-B,固定成对共现的匹配高阶结构B,matched,static,B,specified face trade B,30,20,300

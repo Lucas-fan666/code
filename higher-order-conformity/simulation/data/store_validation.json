@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "rows": 3859603,
+  "one_data_table": "observations",
+  "database": "analysis.sqlite",
+  "primary_cohort": "30 networks x 20 paired tasks",
+  "relative_effect": "ratio of pooled means; bootstrap numerator and denominator together",
+  "display_gain": "negative of stored delta MSE",
+  "old_batch": "SI cross-validation only",
+  "tightness_cohort": "noise30:30 networks x20 tasks, passive reference logging",
+  "last_update": "2026-12-09",
+  "new_diagnostics": "minority audit; 10800 finite-size/time trajectories; 2400 same-input temporal replays",
+  "probe_cohort": "transition_probe10:10 network blocks x20 tasks; T20/40/80 are paired checkpoints",
+  "integrity": "SQLite quick_check: ok"
+}

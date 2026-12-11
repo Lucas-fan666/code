@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "n": 300,
+  "networks": 30,
+  "tasks": 20,
+  "duration": 20,
+  "step": 0.5,
+  "model": {
+    "n_observe": 5,
+    "k": 2,
+    "beta": 5,
+    "h": 0.1,
+    "mu": 0.25
+  },
+  "schemes": {
+    "P": {
+      "eta": 0,
+      "gamma": 0,
+      "beta": 5
+    },
+    "P*": {
+      "eta": 0.5,
+      "gamma": 0,
+      "beta": 5,
+      "projected": true
+    },
+    "M0": {
+      "eta": 0.5,
+      "gamma": 0,
+      "beta": 5
+    },
+    "M1": {
+      "eta": 0.5,
+      "gamma": 1,
+      "beta": 5
+    },
+    "M2": {
+      "eta": 0.5,
+      "gamma": 2,
+      "beta": 5
+    },
+    "Random": {
+      "eta": 0.5,
+      "gamma": 0,
+      "beta": 0
+    },
+    "SupportOnly": {
+      "eta": 0.5,
+      "gamma": 2,
+      "beta": 0
+    },
+    "Mean": {
+      "eta": 0.5,
+      "gamma": 0,
+      "beta": 0,
+      "mean_rule": true
+    }
+  },
+  "shapes": [
+    "uniform",
+    "unimodal",
+    "bimodal",
+    "skewed",
+    "asymmetric_bimodal"
+  ],
+  "seed": 20261125,
+  "matched_seed": 20261126,
+  "families": [
+    "d_ring",
+    "b_degree7"
+  ],
+  "bandwidths": [
+    0.02,
+    0.025,
+    0.03
+  ],
+  "threshold_factors": [
+    1.0,
+    1.25,
+    1.5
+  ],
+  "density_bins": 500,
+  "sampling_keys": "20261207 scale-cohort keys, unchanged",
+  "matching": "each face of rate lambda2 -> 3 pair events of rate lambda2/2",
+  "intervals": "4000 network-block bootstrap draws; ratio of pooled means for relative effects"
+}

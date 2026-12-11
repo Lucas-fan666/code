@@ -1,0 +1,3 @@
+profile,scheme,noise_ratio,start,end,metric,value,ci_low,ci_high
+d_ring,M2,1.8,2,20,gain_recovery_pct,1.2428943802747385,0.6895785595913082,1.8307603290629848
+b_degree7,M2,1.8,2,20,gain_recovery_pct,0.48986188177506584,-0.037028944092508016,1.0877592360720265

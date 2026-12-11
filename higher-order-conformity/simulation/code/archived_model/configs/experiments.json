@@ -1,0 +1,91 @@
+{
+  "default_profiles": {
+    "b": "b_degree7",
+    "c": "c_adaptive",
+    "d": "d_ring",
+    "g": "g_contacts"
+  },
+  "defaults": {
+    "n_nodes": 300,
+    "networks": 12,
+    "tasks": 20,
+    "seed": 20261125,
+    "duration": 20.0,
+    "checkpoint_step": 0.5,
+    "initial_sd": 0.12,
+    "initial_shapes": ["uniform", "unimodal", "bimodal", "skewed"],
+    "theta": 0.5,
+    "eta": 0.5,
+    "gammas": [0.0, 1.0, 2.0],
+    "pure_edges": true,
+    "bandwidths": [0.025],
+    "save_events": true,
+    "model": {"n_observe": 5, "k": 2, "beta": 5.0, "h": 0.10, "mu": 0.25}
+  },
+  "profiles": {
+    "d_ring": {
+      "network": "d",
+      "topology": "ring",
+      "flat_extra_etas": [0.25],
+      "bandwidths": [0.020, 0.025, 0.030]
+    },
+    "d_matched": {
+      "network": "d",
+      "topology": "matched",
+      "seed": 20261126,
+      "gammas": [0.0, 2.0]
+    },
+    "b_degree7": {
+      "network": "b",
+      "topology": "er",
+      "target_degree": 7.0,
+      "edge_mode": "undirected"
+    },
+    "b_p20": {
+      "network": "b",
+      "topology": "er",
+      "p": 0.2,
+      "edge_mode": "directed"
+    },
+    "c_adaptive": {
+      "network": "c",
+      "topology": "adaptive",
+      "target_degree": 7.0,
+      "edge_mode": "undirected",
+      "rewire_interval": 2.0,
+      "rewire_candidates": 3,
+      "rewire_truth": 0.5
+    },
+    "c_p20": {
+      "network": "c",
+      "topology": "adaptive",
+      "p": 0.2,
+      "edge_mode": "directed",
+      "rewire_interval": 2.0,
+      "rewire_candidates": 3,
+      "rewire_truth": 0.9,
+      "theta": 0.9
+    },
+    "g_contacts": {
+      "network": "g",
+      "topology": "contacts",
+      "networks": 1,
+      "tasks": 240,
+      "gammas": [0.0, 2.0],
+      "min_edge_bins": 1,
+      "min_face_bins": 1
+    },
+    "g_matched": {
+      "network": "g",
+      "topology": "matched",
+      "networks": 1,
+      "tasks": 240,
+      "seed": 20261126,
+      "gammas": [0.0, 2.0],
+      "min_edge_bins": 1,
+      "min_face_bins": 1,
+      "max_trades": 20,
+      "trade_budget": 250000
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "parameter_maps": {
+    "b_degree7": {
+      "all_cells": 104,
+      "positive": 104,
+      "positive_ci": 104,
+      "gamma_h_cells": 72,
+      "gamma_h_positive_ci": 72
+    },
+    "d_ring": {
+      "all_cells": 104,
+      "positive": 104,
+      "positive_ci": 104,
+      "gamma_h_cells": 72,
+      "gamma_h_positive_ci": 72
+    }
+  },
+  "coverage": {
+    "points": 11,
+    "spearman": -0.37616261975150656,
+    "p_descriptive": 0.2542121139560846,
+    "interpretation": "No universal pooled monotone relation; within-B size trend is descriptive, not isolated causality."
+  },
+  "primary_networks": 30,
+  "tasks_per_network": 20,
+  "contacts": "one observed topology each; 240 paired tasks, conditional task intervals",
+  "empirical": [
+    {
+      "scheme": "",
+      "metric": "dense_minus_center_weighted",
+      "value": -0.0005006955703907,
+      "ci_low": -0.0006584262423463,
+      "ci_high": -0.0003490486173334
+    },
+    {
+      "scheme": "",
+      "metric": "dense_minus_distance_discount",
+      "value": -0.0013748242687075,
+      "ci_low": -0.0016267891023264,
+      "ci_high": -0.0011345725783924
+    },
+    {
+      "scheme": "",
+      "metric": "dense_minus_mean",
+      "value": -0.0021422209314793,
+      "ci_low": -0.0024282349595172,
+      "ci_high": -0.0018671135087201
+    },
+    {
+      "scheme": "",
+      "metric": "dense_minus_median",
+      "value": -8.194776077479671e-05,
+      "ci_low": -0.0001689915293386,
+      "ci_high": 4.869074878074631e-07
+    },
+    {
+      "scheme": "",
+      "metric": "dense_minus_two_step_mean",
+      "value": -0.0018541432524373,
+      "ci_low": -0.0021319977218776,
+      "ci_high": -0.0015894437146317
+    },
+    {
+      "scheme": "",
+      "metric": "dense_minus_unchanged",
+      "value": -0.0191162149327135,
+      "ci_low": -0.0206323745996992,
+      "ci_high": -0.0176805600670568
+    },
+    {
+      "scheme": "center_weighted",
+      "metric": "prediction_mse",
+      "value": 0.0244896207304004,
+      "ci_low": 0.0232940404238147,
+      "ci_high": 0.0257896274617742
+    },
+    {
+      "scheme": "dense_reference",
+      "metric": "dense_vs_mean_gain_pct",
+      "value": 8.197960104693202,
+      "ci_low": 7.114260634296197,
+      "ci_high": 9.318604686914568
+    },
+    {
+      "scheme": "dense_reference",
+      "metric": "prediction_mse",
+      "value": 0.0239889251600096,
+      "ci_low": 0.0227768875383498,
+      "ci_high": 0.0252956879072978
+    },
+    {
+      "scheme": "distance_discount",
+      "metric": "prediction_mse",
+      "value": 0.0253637494287171,
+      "ci_low": 0.0241669144587169,
+      "ci_high": 0.026676299850641
+    },
+    {
+      "scheme": "mean",
+      "metric": "prediction_mse",
+      "value": 0.026131146091489,
+      "ci_low": 0.0249344021162183,
+      "ci_high": 0.0274286598792707
+    },
+    {
+      "scheme": "median",
+      "metric": "prediction_mse",
+      "value": 0.0240708729207844,
+      "ci_low": 0.022873461466524,
+      "ci_high": 0.0253649577837342
+    },
+    {
+      "scheme": "two_step_mean",
+      "metric": "prediction_mse",
+      "value": 0.025843068412447,
+      "ci_low": 0.0246644219993367,
+      "ci_high": 0.02710658143975
+    },
+    {
+      "scheme": "unchanged",
+      "metric": "prediction_mse",
+      "value": 0.0431051400927232,
+      "ci_low": 0.0408805870309661,
+      "ci_high": 0.0454943673241371
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "profile": "d_ring",
+      "informed": 0.4,
+      "noise_ratio": 0.25,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.4,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.4,
+      "noise_ratio": 4.0,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.4,
+      "noise_ratio": 4.0,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 0.25,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 4.0,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "d_ring",
+      "informed": 0.6,
+      "noise_ratio": 4.0,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.4,
+      "noise_ratio": 0.25,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.4,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.4,
+      "noise_ratio": 4.0,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.4,
+      "noise_ratio": 4.0,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 0.25,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 0.25,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 4.0,
+      "gamma": 0,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    },
+    {
+      "profile": "b_degree7",
+      "informed": 0.6,
+      "noise_ratio": 4.0,
+      "gamma": 2,
+      "max_state_error": 0.0,
+      "counts_identical": true
+    }
+  ]
+}
